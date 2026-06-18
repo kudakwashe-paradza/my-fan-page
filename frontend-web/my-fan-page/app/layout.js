@@ -13,7 +13,7 @@ export default function RootLayout({ children }) {
       <body>
         {/* <Nav /> */}
         {children}
-        <footer style={{ marginTop: "3rem", textAlign: "center", color: "#888" }}>
+        <footer style={{ marginTop: "2rem", textAlign: "center", color: "#530707" }}>
           Built with Next.js 💙
         </footer>
       </body>

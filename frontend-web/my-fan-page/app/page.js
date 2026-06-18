@@ -3,7 +3,8 @@ import { items } from "./data";
 import Hero from "./components/Hero";
 import CardGrid from "./components/CardGrid";
 import "./globals.css";
-import Link from "next/link";
+import Nav from "./components/Nav";
+
 
 
 
@@ -11,10 +12,11 @@ import Link from "next/link";
 export default function Home() {
   return (
     <div className='whole'>
+      <Nav />
     <main>
       <Hero
-        title="🎮 My Favorite Video Games"
-        tagline="A few games I could play forever — and why they're worth your time."
+        title=" Finer things"
+        tagline="take a look around and maybe you just might just uncover a new interest."
       />
       <CardGrid items={items} />
     </main>

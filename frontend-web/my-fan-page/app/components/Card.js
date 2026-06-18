@@ -6,7 +6,7 @@ export default function Card({ name, blurb, rating, emoji, image }) {
   return (
     <article className={styles.card}>
       {image ? (
-        <Image src={image} alt={name} width={240} height={140} />
+        <Image src={image} alt={name} width={240} height={260} />
       ) : (
         <div className={styles.emoji}>{emoji}</div>
       )}

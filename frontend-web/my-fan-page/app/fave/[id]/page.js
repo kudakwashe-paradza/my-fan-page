@@ -1,4 +1,4 @@
-import { items } from "../../data";
+import { items } from "./data";
 import Hero from "./components/Hero";
 
 export default async function FaveDetail({ params }) {

@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function Hero({ title, tagline }) {
   return (
     <header className="hero">
